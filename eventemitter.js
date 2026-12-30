@@ -1,13 +1,10 @@
-const EventEmitter = require('events'); 
-const myEmitter = new EventEmitter();
-
-myEmitter.on('greet',(name) => {
-    console.log(`Hello ${name}! Welcome to Node.js!`);
+const EventEmitter=require('events');
+const myEmitter=new EventEmitter();
+myEmitter.on('greet',(name)=>{
+    console.log('Hello,${name}!Welcome to Node.js')
 });
-
-myEmitter.on('exit',() => {
-    console.log("Application closed.");
+myEmitter.on('exit',()=>{
+    console.log('Exiting the application......')
 });
-
-myEmitter.emit('greet','2nd year CSE(DS) student'); 
-myEmitter.emit('exit');
+myEmitter.emit('greet','2nd year')
+myEmitter.emit('exit')
